@@ -1,10 +1,6 @@
 # SAGE-Data
 
-This repository contains the participant data used for analysis in the SAGE project.
-
-## Repository Structure
-
-The main dataset is stored in the `Data/` folder and is organized by participant:
+This repository contains the participant data used for analysis in the SAGE project. The dataset is stored in the `Data/` folder and is organized by participant:
 
 - `Data/P1`
 - `Data/P2`
@@ -22,18 +18,16 @@ Some participants completed the study in multiple recording segments, so their d
 - **P3**: 1 session
 - **P4**: 1 session
 
-This session-based structure preserves the original collection flow and makes it easier to analyze each recording period separately.
-
 ## File Types
 
-Each participant folder contains up to three main file types:
+Each participant folder contains three main file types:
 
 ### 1. Hand Tracking Files
 Example:
 - `P1_Hand_Tracking_Session_1.csv`
 - `P3_Hand_Tracking.csv`
 
-These files contain frame-level hand tracking data recorded during the interaction task. They are used to analyze hand motion over time and to support intent and interaction modeling.
+These files contain frame-level hand tracking data recorded during the interaction task. They are used to analyze hand motion over time and to support intent and interaction modeling. 
 
 ### 2. Letterboard Button Pose Files
 Example:
